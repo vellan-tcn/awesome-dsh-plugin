@@ -1,0 +1,6 @@
+url: https://github.com/vellan-tcn/TIA21-Portal-Plugin
+name: vellan-tcn/TIA21-Portal-Plugin
+category: tools
+description:
+  en: Drive Siemens TIA Portal V20/V21 through the TIA Openness MCP server, with operating discipline and SCL/LAD coding skills bundled.
+  zh: 通过 TIA Openness MCP 服务操控西门子博途 TIA Portal V20/V21，附带操作纪律与 SCL/LAD 编程技能。
